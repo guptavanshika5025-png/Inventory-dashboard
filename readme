@@ -1,0 +1,84 @@
+# 📦 Inventory Management Dashboard
+
+A modern, interactive inventory management dashboard built with **Streamlit** and **Plotly**. Track stock levels, get low-stock alerts, and analyze inventory value across categories and suppliers — all in one place.
+
+🔗 **Live App:** [https://inventory-dashboard.streamlit.app](https://inventory-dashboard.streamlit.app) <!-- replace with your actual Streamlit URL -->
+
+---
+
+## ✨ Features
+
+- **📊 Stock Level Overview** — Visualize stock quantities by product, warehouse, and status (Out of Stock, Low Stock, Adequate, Overstocked)
+- **🚨 Low Stock Alerts** — Automatically flag items at or below reorder thresholds, with suggested reorder quantities and estimated restocking costs
+- **🗂️ Category Analysis** — Break down inventory value, unit sales, and stock distribution by product category
+- **🏭 Supplier Analysis** — Compare suppliers by inventory value, lead time, and low-stock exposure
+- **💰 Inventory Valuation** — View total inventory value (cost vs. retail), profit margins, and Pareto (80/20) analysis of high-value SKUs
+- **🔍 Interactive Filters** — Filter by category, supplier, warehouse, and stock status; search by product name or SKU
+- **📥 CSV Import/Export** — Upload your own inventory CSV or export filtered results and reorder lists
+
+---
+
+## 🖥️ Tech Stack
+
+- [Streamlit](https://streamlit.io/) — Web app framework
+- [Plotly](https://plotly.com/python/) — Interactive charts and visualizations
+- [Pandas](https://pandas.pydata.org/) — Data processing
+- [NumPy](https://numpy.org/) — Sample data generation
+
+---
+
+## 🚀 Getting Started (Run Locally)
+
+### Prerequisites
+- Python 3.9 or higher
+- pip
+
+### Installation
+
+1. **Clone the repository**
+```bash
+   git clone https://github.com/guptavanshika5025-png/Inventory-dashboard.git
+   cd Inventory-dashboard
+```
+
+2. **(Optional) Create a virtual environment**
+```bash
+   python -m venv venv
+   venv\Scripts\activate      # Windows
+   source venv/bin/activate   # macOS/Linux
+```
+
+3. **Install dependencies**
+```bash
+   pip install -r requirements.txt
+```
+
+4. **Run the app**
+```bash
+   streamlit run inventory_dashboard.py
+```
+
+5. Open your browser at `http://localhost:8501`
+
+---
+
+## 📄 Using Your Own Data
+
+By default, the dashboard generates realistic sample inventory data. To use your own data, upload a CSV via the sidebar with the following columns:
+
+| Column | Description |
+|---|---|
+| `product_id` | Unique SKU identifier |
+| `product_name` | Name of the product |
+| `category` | Product category |
+| `supplier` | Supplier name |
+| `unit_cost` | Cost per unit |
+| `unit_price` | Selling price per unit |
+| `stock_qty` | Current quantity in stock |
+| `reorder_level` | Threshold to trigger reorder alerts |
+| `warehouse` | Storage location *(optional)* |
+| `last_restocked` | Date last restocked *(optional)* |
+
+---
+
+## 📂 Project Structure
